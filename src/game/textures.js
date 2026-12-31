@@ -35,6 +35,7 @@ function makeBallTexture(scene) {
   ctx.strokeStyle = '#fff2dc';
   ctx.lineWidth = 1.6;
   ctx.stroke();
+
   ctx.beginPath();
   ctx.arc(c - 4, c - 5, 2.2, 0, Math.PI * 2);
   ctx.fillStyle = 'rgba(255,255,255,0.75)';
@@ -50,7 +51,7 @@ function makeCrowdTexture(scene) {
   const canvas = scene.textures.createCanvas('crowd', w, h);
   const ctx = canvas.getContext();
 
-  const colors = ['#ff5a5f', '#ffd21f', '#2ec5ff', '#ff8ad8', '#7cff6b', '#ff9f43', '#ffffff', '#a78bfa']:
+  const colors = ['#ff5a5f', '#ffd21f', '#2ec5ff', '#ff8ad8', '#7cff6b', '#ff9f43', '#ffffff', '#a78bfa'];
   const skin = ['#ffd9b3', '#f2bd8f', '#d99a6c', '#ffe4c7'];
 
   for (let row = 0; row < 6; row++) {
@@ -93,7 +94,8 @@ function makeCrowdTexture(scene) {
     ctx.fill();
     ctx.lineWidth = 1.6;
     ctx.strokeStyle = 'rgba(12,18,46,0.8)';
-    ctx.stroke();
+    ctx.fillStyle = colors[(i * 3) % colors.length];
+    ctx.fill();
   }
 
   canvas.refresh();

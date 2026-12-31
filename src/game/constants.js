@@ -1,5 +1,5 @@
 // Shared size, layout and tuning values for the game.
-// All positions are in the 960 \ 540 design space.
+// All positions are in the 960 x 540 design space.
 
 export const WIDTH = 960;
 export const HEIGHT = 540;
