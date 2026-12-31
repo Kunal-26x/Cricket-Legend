@@ -48,7 +48,7 @@ export class Ball {
     this.scene.time.delayedCall(delay, () => {
       if (!this.active) return;
       this.scene.tweens.add({
-        targets: [this.sprite, this.shadow, this.glow,
+        targets: [this.sprite, this.shadow, this.glow],
         alpha: 0,
         duration,
         onComplete: () => this.hide(),
