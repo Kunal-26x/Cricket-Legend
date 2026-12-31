@@ -1,0 +1,18 @@
+{
+  "name": "cricket-legends",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Cricket Legends: Rise of the Underdog - a 2D anime cricket game built with Phaser 3.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "phaser": "^3.90.0"
+  },
+  "devDependencies": {
+    "vite": "^7.1.0"
+  }
+}
